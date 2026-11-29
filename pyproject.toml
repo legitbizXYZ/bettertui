@@ -1,5 +1,5 @@
 [project]
-name = "bettertui"
+name = "bettercaptui"
 version = "0.1.0"
 description = "A friendlier TUI front-end for bettercap, driving it over its REST API."
 readme = "README.md"
@@ -8,6 +8,14 @@ authors = [
     { name = "legit{biz} —research", email = "research@legitbiz.xyz" }
 ]
 requires-python = ">=3.10"
+keywords = ["bettercap", "tui", "network", "security", "pentest", "textual", "cli"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Operating System :: OS Independent",
+    "Environment :: Console",
+    "Topic :: Security",
+    "Topic :: System :: Networking",
+]
 dependencies = [
     "textual>=0.80",
     "httpx>=0.27",

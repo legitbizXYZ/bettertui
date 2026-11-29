@@ -1,6 +1,7 @@
 # bettertui
 
 [![ci](https://github.com/legitbizXYZ/bettertui/actions/workflows/ci.yml/badge.svg)](https://github.com/legitbizXYZ/bettertui/actions/workflows/ci.yml)
+[![pypi](https://img.shields.io/pypi/v/bettercaptui?color=10b981&labelColor=050505)](https://pypi.org/project/bettercaptui/)
 ![python](https://img.shields.io/badge/python-3.10%2B-050505?logo=python&logoColor=10b981)
 ![license](https://img.shields.io/badge/license-MIT-050505)
 [![legit{biz}](https://img.shields.io/badge/legit%7Bbiz%7D-%E2%80%94research-10b981?labelColor=050505)](https://research.legitbiz.xyz)
@@ -48,10 +49,12 @@ can evolve on its own. Same pattern as `wifite` over `aircrack-ng`.
 
 ```bash
 # 1. bettercap must be installed (https://www.bettercap.org/installation/)
-# 2. install bettertui
-uv tool install git+https://github.com/legitbizXYZ/bettertui
-# or from a local clone:
-# pip install -e .          # or: pip install -r requirements.txt
+# 2. install bettertui (Homebrew or PyPI)
+brew install legitbizXYZ/tap/bettertui
+# or via PyPI:
+pip install bettercaptui          # or: uv tool install bettercaptui
+# or from source:
+# uv tool install git+https://github.com/legitbizXYZ/bettertui
 
 # 3. start bettercap with REST on (root, picks your interface)
 sudo ./scripts/start-bettercap.sh wlan0 admin s3cret
