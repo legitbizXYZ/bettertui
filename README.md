@@ -2,11 +2,12 @@
 
 [![ci](https://github.com/legitbizXYZ/bettertui/actions/workflows/ci.yml/badge.svg)](https://github.com/legitbizXYZ/bettertui/actions/workflows/ci.yml)
 [![pypi](https://img.shields.io/pypi/v/bettercaptui?color=10b981&labelColor=050505)](https://pypi.org/project/bettercaptui/)
+[![aur](https://img.shields.io/aur/version/bettertui?color=10b981&labelColor=050505)](https://aur.archlinux.org/packages/bettertui)
 ![python](https://img.shields.io/badge/python-3.10%2B-050505?logo=python&logoColor=10b981)
 ![license](https://img.shields.io/badge/license-MIT-050505)
 [![legit{biz}](https://img.shields.io/badge/legit%7Bbiz%7D-%E2%80%94research-10b981?labelColor=050505)](https://research.legitbiz.xyz)
 
-![bettertui workflow](docs/bettertui-demo.gif)
+![bettertui workflow](https://raw.githubusercontent.com/legitbizXYZ/bettertui/main/docs/bettertui-demo.gif)
 
 A friendlier terminal UI for [bettercap](https://www.bettercap.org/). It doesn't
 replace the engine — it drives the real bettercap over its REST API and gives you
@@ -49,10 +50,12 @@ can evolve on its own. Same pattern as `wifite` over `aircrack-ng`.
 
 ```bash
 # 1. bettercap must be installed (https://www.bettercap.org/installation/)
-# 2. install bettertui (Homebrew or PyPI)
+# 2. install bettertui (Homebrew, PyPI, or AUR)
 brew install legitbizXYZ/tap/bettertui
 # or via PyPI:
 pip install bettercaptui          # or: uv tool install bettercaptui
+# or on Arch Linux (AUR):
+yay -S bettertui
 # or from source:
 # uv tool install git+https://github.com/legitbizXYZ/bettertui
 
@@ -159,3 +162,16 @@ Working: live hosts/modules/events, scan + ARP + sniff + ban recipes, raw
 command bar, the recipe/wizard catalog (`w`), a per-host detail view (`Enter`),
 optional WebSocket event streaming (`--stream`), and a browser dashboard
 (`bettertui-web`). All covered by the pytest suite.
+
+---
+
+## More from [`legit{biz} —research`](https://research.legitbiz.xyz)
+
+| Tool | What it does | Install |
+|---|---|---|
+| **[doxxx](https://github.com/legitbizXYZ/doxxx)** | Local-first username, email & phone OSINT CLI + MCP server (3,158 modules, 5-hop pivots) | `uv tool install doxxx` · `brew install legitbizXYZ/tap/doxxx` · `yay -S doxxx` |
+| **[govint](https://github.com/legitbizXYZ/govint)** | Public-records OSINT across 20 US databases into one entity graph & sourced dossier | `uv tool install govint` · `brew install legitbizXYZ/tap/govint` · `yay -S govint` |
+| **[unredact.tools](https://github.com/legitbizXYZ/unredact.tools)** | Inspect & scrub leaking metadata, failed PDF redactions, hidden layers & tracking dots | `uv tool install unredact-tools` · `brew install legitbizXYZ/tap/unredact-tools` · `yay -S unredact-tools` |
+| **[keyhound](https://github.com/legitbizXYZ/keyhound)** | Parallel Rust TUI & scanner for secrets, PII & cards across trees, git, archives & mail | `cargo install --git https://github.com/legitbizXYZ/keyhound` · `yay -S keyhound` · `pacman -S keyhound` |
+| **[amass-wizard](https://github.com/legitbizXYZ/amass-wizard)** | Interactive OWASP Amass v5 configurator with key import & parallel 22-API validation | `brew install legitbizXYZ/tap/amass-wizard` · `yay -S amass-wizard` |
+| **[hydra-onion](https://github.com/legitbizXYZ/hydra-onion)** | Hardened loopback-only Tor v3 onion service wrapper with x25519 client auth | `git clone https://github.com/legitbizXYZ/hydra-onion` |
