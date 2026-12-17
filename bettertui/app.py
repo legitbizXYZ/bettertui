@@ -16,6 +16,7 @@ from textual.containers import Horizontal, Vertical
 from textual.widgets import DataTable, Footer, Header, Input, RichLog, Static
 
 from .api import BettercapClient, BettercapError, Event, Host
+from .banner import BrandedParser
 from .detail import ACT_ARP, ACT_MITM, ACT_SCAN, ACT_STOP, HostDetail
 from .recipes import Recipe
 from .wizard import RecipeCatalog, RecipeForm
@@ -319,7 +320,7 @@ def _ip_key(ip: str):
 
 
 def build_parser() -> argparse.ArgumentParser:
-    p = argparse.ArgumentParser(prog="bettertui", description="A friendlier TUI for bettercap.")
+    p = BrandedParser(prog="bettertui", description="A friendlier TUI for bettercap.")
     p.add_argument("--host", default="127.0.0.1", help="bettercap REST host")
     p.add_argument("--port", type=int, default=8081, help="bettercap REST port")
     p.add_argument("-u", "--user", default="user", help="api.rest username")
@@ -331,6 +332,9 @@ def build_parser() -> argparse.ArgumentParser:
         action="store_true",
         help="stream events over WebSocket instead of polling (needs the 'websockets' extra)",
     )
+    # The --help screen parodies ettercap's -T/-C/-G interface switches; there
+    # is only one interface, so this is accepted and does nothing.
+    p.add_argument("-T", "--textual", action="store_true", help=argparse.SUPPRESS)
     return p
 
 
